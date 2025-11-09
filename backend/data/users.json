@@ -1,0 +1,20 @@
+{
+    "users": [
+      {
+        "id": "1",
+        "username": "admin",
+        "email": "admin@example.com",
+        "password": "$2a$10$tJyp.9CqcAAbp/etOF9mNOfpzWsL9O46Jgl/vTVAXFWA8sWjdArbC",
+        "role": "admin",
+        "fullName": "Administrator"
+      },
+      {
+        "id": "2", 
+        "username": "user1",
+        "email": "user1@example.com",
+        "password": "$2a$10$qel0LMgIh6cuES4hXmLncOPnwBvKjgLGNJQJ/mrQr2S59zAF3CwMC",
+        "role": "user",
+        "fullName": "John Doe"
+      }
+    ]
+  }
